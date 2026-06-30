@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scipy
+matplotlib
+openpyxl
+pingouin
+factor_analyzer
+scikit-learn<1.8
